@@ -9,7 +9,7 @@ Enter temperature in celsius. Outputs temperature in kelvin and farenheit. GUI W
 
 
 ## MeepMoop.py
-Lil window for submit text, reset text yadda yadda
+MoopMeep.py but static
 
 ## MoopMeep.py
 MeepMoop.py but dynamic
