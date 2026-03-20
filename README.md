@@ -4,6 +4,17 @@ Haven't full planned, mostly an area to test random things
 No Peeking!
 
 
+## TempConverter.py
+Enter temperature in celsius. Outputs temperature in kelvin and farenheit. GUI Window.
+
+
+## MeepMoop.py
+Lil window for submit text, reset text yadda yadda
+
+## MoopMeep.py
+MeepMoop.py but dynamic
+
+
 ## Mayonnaise.py
 Beat around the bush to get meaning, beat around eggs to get mayonnaise, aptly named no?
 Literally a template that i'm gonna play around with when looking through tkinter.
