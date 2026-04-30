@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import ttk
 
 def buttsTouched():
-    strvar.set("SOUND THE BELLS NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO")
+    strvar.set("SOUND THE BELLS")
 
 window = tk.Tk()
 window.title('Hellow There')
